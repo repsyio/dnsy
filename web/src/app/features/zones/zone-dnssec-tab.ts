@@ -245,8 +245,7 @@ const REGISTRAR_ROLLOVER =
                 <ul class="mb-3 grid gap-1">
                   @for (r of v.rollover.rollovers; track r.new_key_id) {
                     <li>
-                      Rollover of the <span class="uppercase">{{ r.role }}</span
-                      >:
+                      Rollover of the <span class="uppercase">{{ r.role }}</span>:
                       @if (r.state === 'awaiting_ds_confirmation') {
                         waiting for you to publish the new DS at the registrar and confirm it below.
                       } @else {

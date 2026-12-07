@@ -36,8 +36,7 @@ const ACTIONS: AclAction[] = ['allow', 'refuse', 'drop'];
           <h2 id="acl-h" class="mb-1 section-title">Access rules</h2>
           <p class="mb-4 text-sm text-muted">
             Clients matching no rule get the default action:
-            <span class="badge badge-ok">{{ defaultAction() }}</span
-            >. The first matching rule wins.
+            <span class="badge badge-ok">{{ defaultAction() }}</span>. The first matching rule wins.
           </p>
           <form
             class="mb-4 grid grid-cols-1 gap-3 sm:grid-cols-6"

@@ -31,12 +31,12 @@
     "@angular/cli": "^22.2.5",
     "@angular/compiler": "^22.2.4",
     "@angular/compiler-cli": "^22.2.4",
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "1.65.0",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^24.19.4",
-    "@vitest/coverage-v8": "^5.1.0",
+    "@vitest/coverage-v8": "^5.1.2",
     "angular-eslint": "22.6.0",
     "eslint": "^10.16.0",
     "jsdom": "^30.0.0",
@@ -46,7 +46,7 @@
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0.2",
     "typescript-eslint": "8.74.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "pnpm": {
     "peerDependencyRules": {
