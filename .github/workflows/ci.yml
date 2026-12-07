@@ -39,7 +39,7 @@ jobs:
           fi
           rustup show active-toolchain || rustup toolchain install
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
-      - uses: taiki-e/install-action@c509219cf42fba86913069efd0ade2458c59337b # v2.90.1
+      - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: just,cargo-nextest,cargo-llvm-cov,cargo-deny,cargo-audit
       - run: just check
@@ -78,7 +78,7 @@ jobs:
           persist-credentials: false
       # Node first: the self-hosted runners ship an old system node that pnpm's installer cannot run
       # under, so Node 24 must be on the PATH before the pnpm action.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
@@ -102,7 +102,7 @@ jobs:
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           key: embed-ui
-      - uses: taiki-e/install-action@c509219cf42fba86913069efd0ade2458c59337b # v2.90.1
+      - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: cargo-nextest
       - run: cargo clippy -p dnsy-api -p dnsy --all-targets --features dnsy/embed-ui,dnsy-api/embed-ui -- -D warnings
@@ -122,7 +122,7 @@ jobs:
           persist-credentials: false
       # Node first: the self-hosted runners ship an old system node that pnpm's installer cannot run
       # under, so Node 24 must be on the PATH before the pnpm action.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
@@ -130,7 +130,7 @@ jobs:
           package_json_file: web/package.json
           cache: true
           cache_dependency_path: web/pnpm-lock.yaml
-      - uses: taiki-e/install-action@c509219cf42fba86913069efd0ade2458c59337b # v2.90.1
+      - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: just
       - run: just web
