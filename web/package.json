@@ -33,7 +33,7 @@
     "@angular/compiler-cli": "^22.3.2",
     "@axe-core/playwright": "4.14.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^24.19.4",
     "@vitest/coverage-v8": "^5.1.2",
